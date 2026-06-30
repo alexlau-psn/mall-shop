@@ -1,0 +1,14 @@
+target/
+*.class
+
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.DS_Store
+
+*.log
+.mvn/wrapper/maven-wrapper.jar
+
+.claude/settings.local.json
